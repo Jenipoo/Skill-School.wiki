@@ -1,0 +1,3 @@
+Welcome to the Skill-School wiki!
+
+This is the first page...
